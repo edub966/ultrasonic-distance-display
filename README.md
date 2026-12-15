@@ -2,9 +2,6 @@
 
 Real-time distance measurement using an HC-SR04 ultrasonic sensor displayed on a 16x2 I2C LCD. Classifies readings into proximity zones and handles out-of-range detection.
 
-## Demo
-> _vid_
-
 ## Hardware
 | Component | Quantity |
 |---|---|
